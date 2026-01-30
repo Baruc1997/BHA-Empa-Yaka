@@ -1,0 +1,26 @@
+{
+  "name": "BHA-Empa Yaka Building Information Modeling",
+  "short_name": "BHA-Empa Yaka",
+  "description": "BHA-Empa Yaka Platinum BIM Engine by Baruc Henriques Alfândega. Professional AEC modeling and documentation.",
+  "icons": [
+    {
+      "src": "https://teu-dominio.com/logo_bha_192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://teu-dominio.com/logo_bha_512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#003366",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
